@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akhira – Coming Soon</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", sans-serif;
+            background: #f7f5f2;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+
+        .container {
+            padding: 40px;
+            max-width: 500px;
+        }
+
+        h1 {
+            font-size: 42px;
+            margin-bottom: 5px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: #555;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 12px 22px;
+            background: #8b6f47;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: 500;
+        }
+
+        footer {
+            position: absolute;
+            bottom: 20px;
+            width: 100%;
+            text-align: center;
+            font-size: 14px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Akhira</h1>
+        <p>Elegante Duftanhänger, Gebetsteppiche & mehr.<br><br>
+        Unsere Website befindet sich derzeit im Aufbau.</p>
+
+        <a class="button" href="https://instagram.com/akhira.de" target="_blank">
+            Folge uns auf Instagram
+        </a>
+    </div>
+
+    <footer>
+        © 2025 Akhira.de – Alle Rechte vorbehalten
+    </footer>
+
+</body>
+</html>
